@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cartão Digital Premium</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">n
+</head>
+
+<body>
+
+    <div class="cartao">
+
+        <!-- TELA INICIAL -->
+        <div id="inicio" class="tela ativa">
+
+            <div class="hero">
+
+                <div class="logo">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+
+                <img src="tatila.png" class="foto">
+
+                <h1>Dr. Rafael Almeida</h1>
+                <h2>Advogado Civil e Trabalhista</h2>
+
+            </div>
+
+            <div class="conteudo">
+
+                <p class="descricao">
+                    Atendimento jurídico estratégico, humanizado e seguro para pessoas,
+                    famílias e empresas.
+                </p>
+
+                <div class="icones">
+
+                    <a class="icone" href="tel:+5514999999999">
+                        <i class="fa-solid fa-phone"></i>
+                        Telefone
+                    </a>
+
+                    <a class="icone" href="https://wa.me/5514999999999" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        WhatsApp
+                    </a>
+
+                    <a class="icone" href="https://maps.google.com" target="_blank">
+                        <i class="fa-solid fa-location-dot"></i>
+                        Localização
+                    </a>
+
+                    <a class="icone" href="mailto:contato@advocacia.com">
+                        <i class="fa-solid fa-envelope"></i>
+                        E-mail
+                    </a>
+
+                    <a class="icone" href="https://instagram.com" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                        Instagram
+                    </a>
+
+                    <a class="icone" href="https://linkedin.com" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                        LinkedIn
+                    </a>
+
+                    <a class="icone" href="https://facebook.com" target="_blank">
+                        <i class="fa-brands fa-facebook"></i>
+                        Facebook
+                    </a>
+
+                    <a class="icone" href="https://www.advocacia.com" target="_blank">
+                        <i class="fa-solid fa-globe"></i>
+                        Site
+                    </a>
+
+                </div>
+
+                <a href="contato.vcf" download class="botao">
+                    <i class="fa-solid fa-address-card"></i>
+                    Adicionar aos contatos
+                </a>
+
+                <button class="botao azul" onclick="abrirServicos()">
+                    <i class="fa-solid fa-briefcase"></i>
+                    Ver áreas de atuação
+                </button>
+
+            </div>
+
+            <div class="rodape">
+                Cartão Digital Interativo
+            </div>
+
+        </div>
+
+        <!-- TELA SERVIÇOS -->
+        <div id="servicos" class="tela">
+
+            <div class="topo-servicos">
+                <div class="logo">
+                    <i class="fa-solid fa-gavel"></i>
+                </div>
+
+                <h1>Áreas de Atuação</h1>
+                <h2>Advocacia Almeida</h2>
+            </div>
+
+            <div class="servicos">
+
+                <div class="card-servico">
+                    <h3><i class="fa-solid fa-file-contract"></i> Direito Civil</h3>
+                    <p>Contratos, cobranças, indenizações e orientação jurídica preventiva.</p>
+                </div>
+
+                <div class="card-servico">
+                    <h3><i class="fa-solid fa-user-tie"></i> Direito Trabalhista</h3>
+                    <p>Atendimento para trabalhadores, empresas, acordos e processos.</p>
+                </div>
+
+                <div class="card-servico">
+                    <h3><i class="fa-solid fa-people-roof"></i> Direito de Família</h3>
+                    <p>Divórcio, guarda, pensão alimentícia e acordos familiares.</p>
+                </div>
+
+                <div class="card-servico">
+                    <h3><i class="fa-solid fa-building"></i> Consultoria Empresarial</h3>
+                    <p>Suporte jurídico para pequenos negócios e empresas em crescimento.</p>
+                </div>
+
+                <button class="botao azul" onclick="voltarInicio()">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Voltar ao cartão
+                </button>
+
+            </div>
+
+            <div class="rodape">
+                Atendimento com hora marcada
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
